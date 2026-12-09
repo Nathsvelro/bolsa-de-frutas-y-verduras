@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-08T11:09:53.348Z",
+  "updatedAt": "2026-12-09T11:52:34.371Z",
   "source": {
     "name": "Google Noticias",
     "url": "https://news.google.com/rss/search?q=M%C3%A9xico+%28frutas+OR+verduras+OR+hortalizas+OR+jitomate+OR+lim%C3%B3n+OR+aguacate%29+%28precios+OR+cosecha+OR+sequ%C3%ADa+OR+lluvias+OR+bloqueos+OR+aranceles+OR+exportaciones%29+when%3A45d&hl=es-419&gl=MX&ceid=MX%3Aes-419",
@@ -14,19 +14,150 @@
   },
   "articles": [
     {
-      "id": "61c61895d7544c70c0bc",
-      "title": "Productores de aguacate en Michoacán inician paro y suspenden inspecciones en Estados Unidos",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOejB2dWJOMk9BYUhhaWQxQ1pNeldXbTl4eGdTcVBBQ29Za0tMdE54dlN2MUNGRWw5dzQyckIwVUhDaEdiNDB1Vmhqa1pCbjlYZS1taUZRSjIzVzB4em5Ma1IwQmhxNkJiU1E3cC1hVXN6d1NIa0szdlRGc2dwU2NQTWNQckNiR2x5dUg3RzRrRGRWM3pZQXZXTEpB?oc=5",
+      "id": "435b9a1e073c77e4a887",
+      "title": "Se enfrentan aguacateros y policías en Michoacán; exigen precios justos y prohibir ingreso de la fruta desde otros estados",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOcFROWERnNHFTOWZGbUJJRkF2VUdyeThnMld6c1JuNG15bjRFU1p1WkVCM3gtZjFJT2lVTkNtSUM2OVAxZE9GUkRHOTd3U0FUd2dLRDJmMVlQa01hVmRPTk05LVpBSUtpSU00ckl5ZFdNUG1iR3Ztd1RZQU42RjJlR1NhV0U0V2dMQjlaZGFJbER1R3MtNXR5ZXlhTm9MZ05hdzh1c1o5cC1zMGRMR2FpTWtmX2lmWkhqTDYyOWo0bDBJc2pqYWVGcmhvMlM4Z9IB4gFBVV95cUxPRDBQMWdXRXJ5MjNvV3o1UEtVR21JSEZYVUgxYnZoRGZBY3ltQWNTMHJ4alphTUk3VU9RZElUX3ZQeTZGbnRBZHdEVWEyTnhvMXVKdjRRUmp0VmstZ0xZR295U19ibE5zRWhTT1p0UGNlZ2hQSFEwbDN0RHJraG5qX0NuOTZGaE9IVE5fbG9Ld3otdXlySFE2c0ZJeGR6QXFSaGthd3BSejlnTEVPb0ppYmR5MTFKbEtYOWJVSFpMQkc1c0NDejJTSXVUdVhmemxwa21HYWtQNWhENllpQjYzWkRB?oc=5",
       "source": {
-        "name": "El Congresista",
-        "url": "https://elcongresista.mx/"
+        "name": "El Universal",
+        "url": "https://www.eluniversal.com.mx/"
       },
-      "publishedAt": "2026-12-08T09:51:21.000Z",
+      "publishedAt": "2026-12-09T07:03:00.000Z",
+      "category": "mercado",
+      "productIds": [],
+      "context": "Si cambian la demanda, el comercio o los costos de venta, pueden cambiar los precios al consumidor."
+    },
+    {
+      "id": "e23b470240d8c09aaa25",
+      "title": "Cae precio del aguacate en Michoacán; productores frenan el corte y exigen mejores pagos",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQWmVOc1dOamlyZm9ESTh6dzNrdzl5VkI0TzZvQkpvMmYyQmg1Y2g1SVB1VXJLUlpVbjBEV1RxYzQwR05vT1MxTUVRVXIwME44MlhCYVRrVFhtVHRFT055dUdwYXFhZk96LXk5XzJUX2xoZ2RBYzEzbThWTkF5Ri1LZ0dUX0xMV1Z3eVYyT3ZZUFdoWGppVTJQQVlaU25qdjlYRnlMaVc1VzV5cG45VjdLUGd0Y3NDMl9lcVpnaWk1amV1VWZhVlFFVHNsLUYzR0lJNGoxSQ?oc=5",
+      "source": {
+        "name": "DigitalMex Periodismo confiable",
+        "url": "https://www.digitalmex.mx/"
+      },
+      "publishedAt": "2026-12-08T21:04:58.000Z",
       "category": "produccion",
       "productIds": [
         "aguacate"
       ],
       "context": "Si cambia el volumen de cosecha o el costo de producir, puede variar la oferta y el precio."
+    },
+    {
+      "id": "7f90f2a50eb340df8725",
+      "title": "Cuánto cuesta preparar la ensalada de manzana en Navidad 2026: Profeco revela los precios de la fruta",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNUWNzT3V6NXQtVTNPeEIzcEFYa2t4czZPVXZRdExRN180NGlfSEZPeUh3MnJIdkp1VGZuV2o3OGRSWHdDOXVfZ1kyeWVOUGNSMDRvNmpobGNZVmlEeHhsbUprZjV3MDlLdEdObDV0TE5OaWRsbW5aN3pPV0VCeDJpMEZ6Wk9yeERtZ1prekNqcF84Rk3SAZMBQVVfeXFMT0RQNUlDRHI0azJPTENYSi1uUURpb0JoNWlrRGl0cm9JM3UwZXBXRnlZSFB1TmdxTVlZMUNjSXRETjhIM3NlRnl3V2RNenk0eWRURjQyZFBaUTV1LURabVg2T2pkd2JKNnJKcXQ2SWhoNzlKNXA1d1hCNV9NM3lxLWY0VHk1WlVBNVV0U1p3dU4wangw?oc=5",
+      "source": {
+        "name": "Telediario",
+        "url": "https://www.telediario.mx/"
+      },
+      "publishedAt": "2026-12-08T20:50:00.000Z",
+      "category": "mercado",
+      "productIds": [
+        "manzana"
+      ],
+      "context": "Si cambian la demanda, el comercio o los costos de venta, pueden cambiar los precios al consumidor."
+    },
+    {
+      "id": "51e97be488e4ac298585",
+      "title": "Las importaciones de hortalizas presionan los precios y afectan a productores mexicanos",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQMzFwLXhqcEtfWmV0cXpmbThNUEdRN3UtRTc0Rzl3cnhvRUVuMS13bFFLLXYxLVpMcF9BRGlBWFVrYmw4QU1iV2N6NVhoUGJqSHNjdENIWURtYTdTMnAxRU02MzFvUjRiU19rQUVoclR6SXhfX0ZRbGRGbVk0T190dl9wWk9TMndLTDBVYm80LUl2WnVPODFacDczVVZpbDR0dnVIa1hNaVFFZjN4Y1ktYjk0OWVvVGN1NmRhS2xySWRTVzJVY0R2SGliMFdGR2VjUVE0?oc=5",
+      "source": {
+        "name": "Debate",
+        "url": "https://www.debate.com.mx/"
+      },
+      "publishedAt": "2026-12-08T19:37:09.000Z",
+      "category": "mercado",
+      "productIds": [],
+      "context": "Si cambian la demanda, el comercio o los costos de venta, pueden cambiar los precios al consumidor."
+    },
+    {
+      "id": "4fe602dca31659f623e3",
+      "title": "México: la papa Alpha sube 40% en una semana en la Central de Abasto de Ciudad de México",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOLUJLVlhpVEVMNnE4eGszZGlhQnBTN0k4UnBPd2YwdmE3Y2FFdk9PcUZzY3JnWEloTC04RGhSMU9fbmYtNjNVQk9ldVRjN0tMNTBnTWpzdi15MzIxZ21hSFVCeUdCNWxSaGZhZndDamNRS2xaZzhIUS1QZDkyLVdGZ1J3aTVCa1pqTWVKOF9nY1BMR0pKckdRS1ZIVFJOc0lNNXJobXg5Um9jR1hjR2xjRWJxRFNudXA4UENpR0tCUlMxVzh0cFNQOGVsaGIyOVNw?oc=5",
+      "source": {
+        "name": "PotatoPro",
+        "url": "https://www.potatopro.com/"
+      },
+      "publishedAt": "2026-12-08T19:30:11.000Z",
+      "category": "mercado",
+      "productIds": [
+        "papa"
+      ],
+      "context": "Si cambian la demanda, el comercio o los costos de venta, pueden cambiar los precios al consumidor."
+    },
+    {
+      "id": "5d4bede72e54248bdbc3",
+      "title": "Estados Unidos Suspende Inspecciones de Aguacate Michoacano por Bloqueos y Protestas de Productores",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQNlJiZUZnTTRyZ09QZnZNaDg0OVJ6OUlWQ05GRzA0LVRiTHh3UjRwMk1QVThlc2syaU9LUzV0Um5fbGFXR1VQZEI1dU9qZ3ZuTXpaMXh1WEg2d3ZfU1RlMklXN0ZhM0p3SE9RdVN4RFd3MTVoSXR2eFdSZWxDMk9pTVd3cVUwM3ZST3NpVTQ2S18yYU54cmZGMTdJZmxDUHV6RmpyNkVrZXpVTkF1UFNINmxQN1N0aFpZVmc0UXh5cUh6MXo4?oc=5",
+      "source": {
+        "name": "Diario CAMBIO22",
+        "url": "https://diariocambio22.mx/"
+      },
+      "publishedAt": "2026-12-08T19:29:52.000Z",
+      "category": "logistica",
+      "productIds": [
+        "aguacate"
+      ],
+      "context": "Si cambia el transporte o el abastecimiento, puede variar la disponibilidad y el costo de los productos."
+    },
+    {
+      "id": "392bc45a845294767bb9",
+      "title": "Exportaciones de aguacate siguen operando en Michoacán pese a alerta de seguridad",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPMWRRLVhXT3VDN0hCWlFKaEJGSUNZMUEzck5hZWhkWGRiWnNsVFljVjdlVk9mX21Ib28wMDNaSkdJYXVCdTR0WlJlT0dDSnE3NlNVYXZkTGpnd1V1cUZfeDdEOHY1ZzlYR0hHVnZvZmFENkNiRklLN2RlenZZREliOHpOWEstNzA?oc=5",
+      "source": {
+        "name": "Periódico Síntesis",
+        "url": "https://sintesis.mx/"
+      },
+      "publishedAt": "2026-12-08T17:57:22.000Z",
+      "category": "mercado",
+      "productIds": [
+        "aguacate"
+      ],
+      "context": "Si cambian la demanda, el comercio o los costos de venta, pueden cambiar los precios al consumidor."
+    },
+    {
+      "id": "eabab4d06f412dfbffdf",
+      "title": "Heladas y exportaciones disparan el jitomate hasta más de 100 pesos: estos son los otros productos que encarecieron",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQcWZrX1Y5X29nNzE1QldnZzFYVUV0WnV2OVV3OWZtMlJVaDkwTnYwSEF2N2NtRHFES2lrNnQxeGk2RUduVEpMbVYtQ1ladEphWHpwdWhsUFo5OGEtOWVJdjRjSUtJdkxCS2hIV1ZRWURiR29LMUJORlFZLUl1aGpYWVlfNE1zVmhsVHZnUDcxMFY2VlNPSXQ0UXBNUTI5Z0ViVW9aQ1JkRmN5R2RfS01GUDNlQzEyMDlOZ2Y2LXZlblN4SEFKejNwZHRXdzdGaTVXZ3EwRFhJUnhjc3lGVGQ3cVFOUG9sTExP?oc=5",
+      "source": {
+        "name": "Grupo Marmor",
+        "url": "https://grupomarmor.com.mx/"
+      },
+      "publishedAt": "2026-12-08T16:24:49.000Z",
+      "category": "clima",
+      "productIds": [
+        "jitomate"
+      ],
+      "context": "Si el clima altera las cosechas o su distribución, puede cambiar la disponibilidad y los precios."
+    },
+    {
+      "id": "5f1a8d372832875962b1",
+      "title": "Canasta básica: tomate, huevo y cebolla podrían encarecerse en México",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNYnNINHJHMWNNaTNiQ3pXX05JSkpjWlNaVGZPclF4Y1lwV2pvaXlXNXJtSDJVS1MyUXAzLXdDUFJsVDhiLUtMNFRKMWtzMWVBSkxzeWlvTDJwaC14SDlzY2pyYUlXUmpRUjFZOTRYVnA2cHkybk5uQ01hc0RtRVl5bkREaGZNQ2paT2ZLRkFCLWRqUzBqUDJfOXpQYmdpNjVF0gGgAUFVX3lxTE1ic0g0ckcxY01pM2JDeldfTklKSmNaU1pUZk9yUXhjWXBXam9peVc1cm1IMlVLUzJRcDMtd0NQUmxUOGItS0w0VEoxa3MxZUFKTHN5aW9MMnBoLXhIOXNjanJhSVdSalFSMVk5NFhWcDZweTJuTm5DTWFzRG1FWXluRERoZk1DalpPZktGQUItZGpTMGpQMl85elBiZ2k2NUU?oc=5",
+      "source": {
+        "name": "eltiempomx.com",
+        "url": "https://eltiempomx.com/"
+      },
+      "publishedAt": "2026-12-08T16:13:47.000Z",
+      "category": "mercado",
+      "productIds": [
+        "cebolla"
+      ],
+      "context": "Si cambian la demanda, el comercio o los costos de venta, pueden cambiar los precios al consumidor."
+    },
+    {
+      "id": "b5b40cde4d7250971089",
+      "title": "Caída del precio del aguacate e inseguridad frenaron exportación a EE.UU.; supervisores de USDA continúan en la región: Juan Carlos Anaya",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPZVVQOFN4ZVJIVUgyQzFCUlZfRmJ0eEtnQ1hzTHZFRkVTTnZ5dUU5ZEMzQlBxN1BSRkxpdjdtaU93YlUzaHVUQ3BsTlpCOFo3XzliSGxHYTRndjBxdHJXWlMzOTFwV01tb3JVbk15cG9PZEx1NUtCTVY3ZmpwT2Z1ekFDZjVrNmgyYUF2ZDdVRDAxSnZ2alhtS3FXek5xeUNFSXRvdm42OEM1VUpueG45VkVBUmNSaUpzTXFiM255V01PbDlXeHh5bnBsdDVSQU5OR1VtTmtILVdQSDlHbElRbVIyZTJQcUhKT3hiX2NESWV2bFhhQmdvbXRwWdIBjwJBVV95cUxOSzdlTFYtVzlRTDVfQXZTUmhFYXZkNWdsbUljRmFqVnpEUERtTU9xYXYtOGF3RURLREpNa3BianNXcWU3TGNpc08ycFg0VTV5dHIwSFpkbHlhUWxmUjJCYWlQbFlod0JxdFpxbFN6UEZqNnVqOUhCNEJTek5KcGNiMUhOZV92ck9sNk5rOUlCeldUYWV0Tnd3Q1lHYXlsT05STmhZMkhpeU5lYlBiXy1mQ3c2dzYzTHJVVTFUbnBXTng1bzB4ejdVNWU2R3JUOEdEa2d3T1Q2MGVWV1FfanBoTGxJeF9qVWFIV2VNLW56cnljb3NOd2lYR3hIbFdNenFLa080OTBTMzFvQmpzVkZV?oc=5",
+      "source": {
+        "name": "W Radio",
+        "url": "https://wradio.com.mx/"
+      },
+      "publishedAt": "2026-12-08T14:10:42.000Z",
+      "category": "mercado",
+      "productIds": [
+        "aguacate"
+      ],
+      "context": "Si cambian la demanda, el comercio o los costos de venta, pueden cambiar los precios al consumidor."
     },
     {
       "id": "efe349ee90fc8ff41d27",
@@ -40,6 +171,21 @@
       "category": "mercado",
       "productIds": [
         "aguacate"
+      ],
+      "context": "Si cambian la demanda, el comercio o los costos de venta, pueden cambiar los precios al consumidor."
+    },
+    {
+      "id": "14bfa801283678e34e1f",
+      "title": "Precio del jitomate, al rojo vivo: se vende en más de 100 pesos el kilo y afecta economía familiar",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOc3RvOHJxbTlCWXNuQ2xJZUMzQjZ5ZmZCUV9EYjU3QnF1Y1JVUjIzaXF1SkNtRmppVDlBdDdkU2h6R2RVNUxGZUpvcjN1ZE11UnRzdWNKWDFIalBZa3lfNVQtemhwcUZfYlVmQXVqeHE0LV9oYUp5NkhUVUZQeUtrS3lmNUVRNUI3TWhsTTk2RUhRbnZ5ckJkSXBMMFBoZjZfaDNQNFFBVDlNb2xGT25sVFBYTjZyNFhDLXJ2V1NrVjhDZEgyMjZnZ1FLUGFpWGZ0bHF0TUd5T2Nrak3SAeABQVVfeXFMTWd0c3Bfa3RjLVc0ZHBtVElYOFJFTXFwbTk3dDF6aVVvdXlzQ1V2U0lWc3R3S2g3Z1VVVEdFRVhhOEJRbTNzeFRJN0NVMFZlQkxjdTc0UHVsWFFpLW1SV0pGb0JHZXRDam1jdm8yTHVqQy1xWFRyUkJ3S29WaHNGTUhHMWZabk9neDRETWc1eXZfeHdsMXBaeWhjUk9qVjlSRW1WZWNtNDRfczZOajRwS3VIdVl6MWQxV1Z0UWVISHVVYmJQNGFtZ3JERmpvZjFrRWU2bFY3aXlfVUQ0c2FzMGE?oc=5",
+      "source": {
+        "name": "El Economista",
+        "url": "https://www.eleconomista.com.mx/"
+      },
+      "publishedAt": "2026-12-07T22:42:38.000Z",
+      "category": "mercado",
+      "productIds": [
+        "jitomate"
       ],
       "context": "Si cambian la demanda, el comercio o los costos de venta, pueden cambiar los precios al consumidor."
     },
@@ -119,21 +265,6 @@
       "context": "Si el clima altera las cosechas o su distribución, puede cambiar la disponibilidad y los precios."
     },
     {
-      "id": "b719a567b9d87fe392df",
-      "title": "EU suspende inspecciones de aguacate michoacano para exportación ante protestas de productores",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOdV95Z05yc0FUdDdsdzZEX0ZTckE2WHJtUVNXaGo0OXI3ck9FZGZFUkk5aGRsdGlnLW1VZU51Y19KbmE5eXpZM3ZsTjUwa1NOSzNqTC1rRlNKT3dkQVU5T1ZTQU9BTEFnTXdFQ3gtM2paUXBkYVRobFhHNmRwLWNkdjEybkYwRm5TOVBYYnR0ZDJJdWNTTnhpVkpYUnphQXVRS1VSZWNtdHJ2SXBrV3U3WWtQckFNZU4tZUdnd3U4SWg2Nm10MFRISnhB?oc=5",
-      "source": {
-        "name": "Proceso",
-        "url": "https://www.proceso.com.mx/"
-      },
-      "publishedAt": "2026-12-07T21:20:20.000Z",
-      "category": "mercado",
-      "productIds": [
-        "aguacate"
-      ],
-      "context": "Si cambian la demanda, el comercio o los costos de venta, pueden cambiar los precios al consumidor."
-    },
-    {
       "id": "a301e90a51669c4323bb",
       "title": "EU frena nuevamente exportaciones de aguacate mexicano ante protestas en Michoacán",
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZmI3dTQxcUhuZTBxdUlFbDVTbjFGelNGWktqUGZZYmVwSzlRRmVPMjNlMjV5VjlWbmhJcWZvekJXejlwS2RKSG1YcXFQMV9QT21RcVhwYUdudUhIV1hDX0h6Y0Y5N0pRaFZsWTZfMnlLWWlWNXN0SjhhaEZWekNHS2ltRVNqaWpEcjZxWnFiOHNZaEt0Qm5xekItOVJQWkNfbEtuMFdkSTk5UHBmSlRiNDl5WkltN1VjSXc?oc=5",
@@ -145,21 +276,6 @@
       "category": "mercado",
       "productIds": [
         "aguacate"
-      ],
-      "context": "Si cambian la demanda, el comercio o los costos de venta, pueden cambiar los precios al consumidor."
-    },
-    {
-      "id": "d15bc7752dafa4b5a65d",
-      "title": "Precio elevado de jitomate es por época invernal, afirma Gobernador",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNVEFJazZXMENZR3dEV2pEemEyUGZsalFkVG5SN3BOaURYQl9IaV9KYkZ2TGVDWlV2SWhnNkY4c2s4ZEloTk5FQXdUNE1ScWpfZlRjZ3Nham05MDRQOGdlbWwyNVJmVWY5a2w4R214VVFKamZyN1dvZUVRWVdpRW1BNXhxNVZqakpkZk5NT1lrNjJOUF9IM3RmMkllMEhsU1lUcUJVQTFNazFUV0xwNzRrUGQ4VVY0eE13Ymc?oc=5",
-      "source": {
-        "name": "El Sol de México",
-        "url": "https://oem.com.mx/"
-      },
-      "publishedAt": "2026-12-07T20:25:32.000Z",
-      "category": "mercado",
-      "productIds": [
-        "jitomate"
       ],
       "context": "Si cambian la demanda, el comercio o los costos de venta, pueden cambiar los precios al consumidor."
     },
@@ -209,21 +325,6 @@
       "context": "Si cambian la demanda, el comercio o los costos de venta, pueden cambiar los precios al consumidor."
     },
     {
-      "id": "5448b1bb02136f615584",
-      "title": "EU frena inspecciones en empacadoras de aguacate en Michoacán, reportan productores",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOYlB2dXM5QS1BVjJPdjQtN280bTJRaUlJNHdJTWQ0TkJFZ3pqTVEyWmZIRk1xSXNNWERvUkg1WFozT0FaS0xXUzZjWjAwV180ZWRtRXBwVG1Pc0xEV2FWcFpVeXdRTXJGaWNWYUZrSkc4S21UZ0xoTU9CaGxORnREVU93VTdHX2hoZXBDWFV5THhMNDJsWEpwcHdEVGJWcWl2VkpYUEFsYjkyMHAwU2MyLVdIZWdRSlo2V3NLUzdnY0hKUDN4elJDbk1tRVExRXlaUm5ReDN4MUI3Y0F6Y3Iw0gHfAUFVX3lxTE5iUHZ1czlBLUFWMk92NC03bzRtMlFpSUk0d0lNZDROQkVnempNUTJaZkhGTXFJc01YRG9SSDVYWjNPQVpLTFdTNmNaMDBXXzRlZG1FcHBUbU9zTERXYVZwWlV5d1FNckZpY1ZhRmtKRzhLbVRnTGhNT0JobE5GdERVT3dVN0dfaGhlcENYVXlMeEw0MmxYSnBwd0RUYlZxaXZWSlhQQWxiOTIwcDBTYzItV0hlZ1FKWjZXc0tTN2djSEpQM3h6UkNuTW1FUTFFeVpSblF4M3gxQjdjQXpjcjA?oc=5",
-      "source": {
-        "name": "Radio Fórmula",
-        "url": "https://www.radioformula.com.mx/"
-      },
-      "publishedAt": "2026-12-07T19:29:27.000Z",
-      "category": "produccion",
-      "productIds": [
-        "aguacate"
-      ],
-      "context": "Si cambia el volumen de cosecha o el costo de producir, puede variar la oferta y el precio."
-    },
-    {
       "id": "2cd738e239e8e2c2cba3",
       "title": "Se detiene exportación de aguacate a Estados Unidos",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBZSVhab01GUGFEUm01UFE5S3pULWdKdFVobXNVckJLZ09xNkJmS2ZIeGJEVXRqZXFXcEIyUkpNMDVfbzFnWFhzS1JQUnhCc1ROb2E4WTRwSGJrZWVTZ2EwSjZMRUJWaTNrRVg1X3pIREFUbi1zUk9MdWM5UlN1dWc?oc=5",
@@ -232,21 +333,6 @@
         "url": "https://xpectrofm.com/"
       },
       "publishedAt": "2026-12-07T19:03:32.000Z",
-      "category": "mercado",
-      "productIds": [
-        "aguacate"
-      ],
-      "context": "Si cambian la demanda, el comercio o los costos de venta, pueden cambiar los precios al consumidor."
-    },
-    {
-      "id": "6852fe9bf6d5915ee68e",
-      "title": "Estados Unidos suspende inspección de aguacate en Michoacán y se frenan exportaciones",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPSWJVM0lMa2hQdWVlVHQ0UlN6TFEwa09XS2ZkVVpWN0draFYyREpkTDE5Q1QyRTZfV0pQb0RYR3M5THF1TVlKSkdUYWRRb19oS2dTU1R5NWdaZDh5X2ppNk9nUVdseWhRZXZaWTV5Z1locWhpSDNwb0FIa3RoNUNuUDJTek1QbS1oWjJnaHF1OXVtdw?oc=5",
-      "source": {
-        "name": "Columna Digital",
-        "url": "https://columnadigital.com/"
-      },
-      "publishedAt": "2026-12-07T18:58:36.000Z",
       "category": "mercado",
       "productIds": [
         "aguacate"
@@ -327,21 +413,6 @@
       "context": "Si cambian la demanda, el comercio o los costos de venta, pueden cambiar los precios al consumidor."
     },
     {
-      "id": "174af07bd94feba27795",
-      "title": "Convocan a paro indefinido de cortes de aguacate en Michoacán; exigen precios justos",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNbEhUdlMtVXM3UlZKdnl4a2UzSWp0S096cmZKNmVpYnlCODVZWUM4VmJoVTh0LVJ2dDNfVmpzdTdUUFpGc1ZZNnllc3VKcmU1T2pHdHhSckp0dFQtLTJXTXh5NnpyeDRxbFpPU213Sl8yRm1Ld3FxXzZtb1oxczBiTUI2QW1PbERCbkFTZGk5X2w3a09VWXE3X3E4VG14T1pTTGRCZEpkb0pzMlhQYngzSDNPY9IBuAFBVV95cUxQYjk0OXhHTXQ2T1NMT1dCWWFxbzBXS0kycVd0elRyS0ZXV3Nnc3BPRWFPa29FN1JhTUptejF2UFN0WVY0NkNETlprTzRYbEdBcDhRZDdSLVcyQmJzQnhtUWgyR3hpaUtwUjJlbEcwVGxZd1JOSmNUSTdvM3ZhNlY0M01LZFo5YVN6Z2daMURiVGlScHZaX3NEN0s4eTJkcUEwMDNWdkwwaGUxcW85cGNqdy1Bdkl1S1Qz?oc=5",
-      "source": {
-        "name": "MiMorelia.com",
-        "url": "https://mimorelia.com/"
-      },
-      "publishedAt": "2026-12-06T22:48:00.000Z",
-      "category": "mercado",
-      "productIds": [
-        "aguacate"
-      ],
-      "context": "Si cambian la demanda, el comercio o los costos de venta, pueden cambiar los precios al consumidor."
-    },
-    {
       "id": "e7320c7382104c1fddd8",
       "title": "Así cambiaron los precios de frutas y verduras en el mercado Hidalgo de Veracruz en siete meses",
       "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNSUtVc0dzSHk1Q21pQy1OZTBnOFZBYTBUbDJ0RDVlWFFieDMyWGNtek5Zd1gwbDF0eFIzVzk2ZTBBVXI4SHE0RndVLWJuQ1YySEhNUHYtQ3J3cFdJS09UVFdkX0h6cFNSd2h0NVVFZUsyVk9QRnh1NFI2ZHBseW51Z1dqRWp4VExmTndJelp3QXpaRjBHS0lPdmxkT1dzaHE0Ylg5WWlvcWpvN0VvTkZybUx6UzJ5YnJ2c3N2dm5QNFp1eTVQSS11UEpuNUpOOTRlVWZHZ3ByTHpYSk9pU0xlOWxDQ0ZMd9IB6wFBVV95cUxOTzFlYTAzYXgxTGpWWFkxRW1VWFRYMm9VdXM0d2hTSjM3RkRud2xYcTVhbk5TSkl2NU9fV3RVSVlsdURGOWYtQUdOWlEwbGFTSElscG95VVVQWTJKUnVEMUpSMmRleGIzTHFVeVFEWVRWS2VrNm1qd01DNXB6NTQ4b19QNi1Ec3FaYkRKSFpZVHlyM3ZEUkM4U0pjN1B6V1NrZ2V5SVo2RVFHNzN6WXVtZWFSbVVEYU5aYVZsQ0FibDVPMWxJNWtVa1pCM0pDZThuTWlIdXQtbHA5NVNRRjF6Q0EySWRRbk1ueFMw?oc=5",
@@ -355,17 +426,17 @@
       "context": "Si cambian la demanda, el comercio o los costos de venta, pueden cambiar los precios al consumidor."
     },
     {
-      "id": "9a3fab93a9994e8f091c",
-      "title": "Productores mexicanos de aguacate levantan protesta y reanudan exportaciones hacia EEUU",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOUUpGRC00NmlxWUk5cTZlNUNuRW5Ca3A4bGdKaVI3VzJqdUpNVERQYkR4ZnNrYmtjbXkxRDRaOC13TTM3MVlzYm9DcnJKRTVkRjM2VTdtSV91XzBpQzZLQXNteFp3bWU1bnAxTmZ4M2t6VFdTWktEbU9HUkRIVExfYXpGakxnTldGX3RkekkxME1LVUxScVV6WUVwTlZuc0g3UldITTVmLVg1RkFacXhxRjNlRGViT2t1eS000gG7AUFVX3lxTE5RSkZELTQ2aXFZSTlxNmU1Q25FbkJrcDhsZ0ppUjdXMmp1Sk1URFBiRHhmc2tia2NteTFENFo4LXdNMzcxWXNib0NyckpFNWRGMzZVN21JX3VfMGlDNktBc214WndtZTVucDFOZngza3pUV1NaS0RtT0dSREhUTF9hekZqTGdOV0ZfdGR6STEwTUtVTFJxVXpZRXBOVm5zSDdSV0hNNWYtWDVGQVpxeHFGM2VEZWJPa3V5LTQ?oc=5",
+      "id": "b2c3f0c269229b60f8f6",
+      "title": "Monitorea Profeco precios de la manzana, ingrediente de la gastronomía decembrina - El Sol de Tlaxcala",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQZWo2QXVTSWFzTGk3LUM3Yk5ua0thNjViU1c0X09BdDloQ2s4dDF5bE9tSUZyMlZ4OEpBb2l5Rjd0Um9GSmswVTJkaTZmekpqRGNvNXRsMHp5ZHVwSV9IZXdXM2JLOHdtLUFBQ3dnUXhGZThMNkhoTmRpbEJjeUZYSkd5NjNQOWI1S2c4anJUWjBVSmRJSWdDa213ZXVsUVkxWGFVUThOeXE2Wm80RVh5cFROS3ZFeTZ5OHRzNDJLMDVWMlIzSWM1RDVR?oc=5",
       "source": {
-        "name": "América TeVé",
-        "url": "https://www.americateve.com/"
+        "name": "El Sol de México",
+        "url": "https://oem.com.mx/"
       },
-      "publishedAt": "2026-12-04T21:52:57.000Z",
+      "publishedAt": "2026-12-04T22:11:35.000Z",
       "category": "mercado",
       "productIds": [
-        "aguacate"
+        "manzana"
       ],
       "context": "Si cambian la demanda, el comercio o los costos de venta, pueden cambiar los precios al consumidor."
     },
@@ -383,19 +454,6 @@
         "jitomate"
       ],
       "context": "Si cambian la demanda, el comercio o los costos de venta, pueden cambiar los precios al consumidor."
-    },
-    {
-      "id": "75bb779bdc3cb0e511bb",
-      "title": "La falta de trabajadores agrícolas preocupa a productores de hortalizas en México",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNSWZxU09WN1EybGo3bzh6VWR0NGdpWmdtTHNZRERDcnNlYVptbHN2eDhvRUdUNjYzX0VVTVVOYUtMeUVsTDFyTUFnbkRIV1d6MHBESkFzbG5wOWg5UHZOX05Fcmt3cEh2YXRYTnZONVJRTTJyeGlkNkdHLU5lUkRNZHFBZG9VRm16S3lSTHk2VENfcWV4THk3LU9yZUJqNkFlcXlIRGJEbGxHVDNjWjQ1bGRhaUF4Rmw5QzUzVF9LcjdoVHZFRmU2Yk00QQ?oc=5",
-      "source": {
-        "name": "Debate",
-        "url": "https://www.debate.com.mx/"
-      },
-      "publishedAt": "2026-12-04T19:35:54.000Z",
-      "category": "produccion",
-      "productIds": [],
-      "context": "Si cambia el volumen de cosecha o el costo de producir, puede variar la oferta y el precio."
     },
     {
       "id": "665c9c42654e5df6f401",
@@ -428,36 +486,6 @@
       "context": "Si el clima altera las cosechas o su distribución, puede cambiar la disponibilidad y los precios."
     },
     {
-      "id": "b733027c51e43af892fa",
-      "title": "¿Cuánto cuesta la manzana para las fiestas decembrinas? Profeco revela dónde está más barata y más cara",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPd2Q3dkpZd2l2MjZyZG1wUS1wRHpiM2piem8xeFZzYW9jNm5YdTF1NkVlajJIckpQb3hpSmZRb1NyM05HQ0c1SUVrYTVzakpzZmZRN19rMVQxLWVjZFh2SGprQl9RV2p0SEp6SFNScnFlNEtLZXNXci1QMkNsTy1pVTlBcEpsbnFkZTRPVllnV0RLMHZNM1JLaVNERS1yR3ZmR3VHeWZpWnRacDViUnFiS2xHYVdrbDRxZTN5MWVKVGNmX19zTEI1b19jSEx4djI4aGduZWVrQjVCUzY3UVVsRmVIN1V4ZGNW?oc=5",
-      "source": {
-        "name": "Línea Directa Portal",
-        "url": "https://lineadirectaportal.com/"
-      },
-      "publishedAt": "2026-12-04T13:58:01.000Z",
-      "category": "mercado",
-      "productIds": [
-        "manzana"
-      ],
-      "context": "Si cambian la demanda, el comercio o los costos de venta, pueden cambiar los precios al consumidor."
-    },
-    {
-      "id": "b2c3f0c269229b60f8f6",
-      "title": "Monitorea Profeco precios de la manzana, ingrediente de la gastronomía decembrina",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQZWo2QXVTSWFzTGk3LUM3Yk5ua0thNjViU1c0X09BdDloQ2s4dDF5bE9tSUZyMlZ4OEpBb2l5Rjd0Um9GSmswVTJkaTZmekpqRGNvNXRsMHp5ZHVwSV9IZXdXM2JLOHdtLUFBQ3dnUXhGZThMNkhoTmRpbEJjeUZYSkd5NjNQOWI1S2c4anJUWjBVSmRJSWdDa213ZXVsUVkxWGFVUThOeXE2Wm80RVh5cFROS3ZFeTZ5OHRzNDJLMDVWMlIzSWM1RDVR?oc=5",
-      "source": {
-        "name": "El Sol de México",
-        "url": "https://oem.com.mx/"
-      },
-      "publishedAt": "2026-12-04T07:14:54.000Z",
-      "category": "mercado",
-      "productIds": [
-        "manzana"
-      ],
-      "context": "Si cambian la demanda, el comercio o los costos de venta, pueden cambiar los precios al consumidor."
-    },
-    {
       "id": "854a36aba22773ca15ee",
       "title": "🍅 ¡Cada vez más caro! El kilo de jitomate se acerca a los 90 pesos en algunos supermercados; te decimos dónde puedes conseguirlo más barato https://mile.io/4CHptEO",
       "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQaWRadlZnQm1Gd2Q4ejlabjBwUEwwcHZQQmFhWTd1bU5mOWMxeDFXRTZxRTdTMHJLOHJod1U3bzdISTQ1Mjl4bzNidDYtSk5Id1kxbnY3LVY2c3hCOWFaTWlqbzA5SUtkYjRpRjBDLTRBVF84c2Zodzk1em9HUmRTQzljRk1iSTRzRS0tUmhydF9aTkE1d0V6VlFrR0pXakQ2dElrdllncUhUU0RmSHZmZF9VN3BKQVJfRkpmSlFyRlFwbTF4VjZBNmZhZnVlRzNZaGV0T01SRzA5VkFtT1doYW5B?oc=5",
@@ -477,7 +505,7 @@
       "title": "Por repunte de precio, comerciantes de CdMx temen disminución en venta de jitomate durante época navideña",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOX3pBMnE0NzR5Z3Foem9Ga2NVNl83TmoxY2dZSHdya3g0c0ZqZlFKQkVrVmMxbTRRSmw2Uk5OZWxtWlgtcHVIWjh0eG9ZRjcyR1NQR2syaTBhdGh6OFNPM3hHNVpVWFVXUG94Zks4RGk1NHZzLUdueVoyT1o5Y25ic3owQ2tmeGZLT1N3d0NJdjYtUlN2aHpCN09IZFjSAZwBQVVfeXFMTUZRSnVEYmQ3emJ2UVFYZHB6WHVJQ1BIMUF3S3lzT0hzdVNHRmZobl9pTTRmMWFhNDN1amRTRHByUHB6anlBT0tZS0otUDRkQlNoWDBoS1FFVC1oUXBkRUFoQzVPOUg1clBfcDZfN3B4VE5hMkFVWFdBcV9SN2NSc3hORnlOeUNQRU5yVXJnVlF4bWJQZGVHbVgzYTRU?oc=5",
       "source": {
-        "name": "Milenio",
+        "name": "MILENIO",
         "url": "https://www.milenio.com/"
       },
       "publishedAt": "2026-12-04T03:31:00.000Z",
@@ -488,11 +516,11 @@
       "context": "Si cambian la demanda, el comercio o los costos de venta, pueden cambiar los precios al consumidor."
     },
     {
-      "id": "ca92ae29f66632d790c8",
+      "id": "987a22a45bac78827120",
       "title": "¿Dónde comprar jitomate más barato? Estos son los precios por kilo en México",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPUDVGckZOdExsMlV2eDZDcWEtS1VsS3lUZW44Nl83MVp6dVVPcFNpMVFrM0VKN05iSlRnZDdVM2xEVU0yZ2E2VTIzdExLWHpudlRudGRSQUFETS1ETlpVTll2QjVkb3JLNTgyQ3hjc3ZYQjdMTUtsVVFubkVsWXlRN1FYZlVxN1pueVhxaUt0RTVVZ1Bp0gGUAUFVX3lxTFBnVnJZMHFnODlhd1lrZ2hpMlpadS1JeGRmN0NDbHBrMDRfd24yM2xlbnFDei1xRTZza2Q5YzRwczdELTVOb0tKYndDNTR6alAzYnlBS2Nud0h0OUxzRzdLOU8wX3BwOEVPellsT29zLU1DQlp6MnlvR05LRGZCRmRUQmhrcjh5enpJNUM0WlRjOV9FYTI?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPUDVGckZOdExsMlV2eDZDcWEtS1VsS3lUZW44Nl83MVp6dVVPcFNpMVFrM0VKN05iSlRnZDdVM2xEVU0yZ2E2VTIzdExLWHpudlRudGRSQUFETS1ETlpVTll2QjVkb3JLNTgyQ3hjc3ZYQjdMTUtsVVFubkVsWXlRN1FYZlVxN1pueVhxaUt0RTVVZ1Bp?oc=5",
       "source": {
-        "name": "Milenio",
+        "name": "MILENIO",
         "url": "https://www.milenio.com/"
       },
       "publishedAt": "2026-12-04T01:54:11.000Z",
@@ -608,34 +636,6 @@
       "context": "Si cambian la demanda, el comercio o los costos de venta, pueden cambiar los precios al consumidor."
     },
     {
-      "id": "ff3633c1e2b50df39c35",
-      "title": "Entre heladas y baja producción se dispara el precio del tomate",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVEtSLXZMQ2FpaGdMYngwUjlFVUtZYlcxc09ZQzY0Y3ZtUEdza05LWDBhM0FUbm56Z3JqVTdvTGFBRHBGbG9iQTRHMWF1al80X09Wck5IWUJ4MEMwMkFiaUNQU1ItXzlXWXZYb3RoQkdxcnhVa1JieUtsYzN2RW5oX0FlcXZGTDlfMXozclBjc2x5M3JWQzNESjROZkJOWWZVYWdjeHkzONIBmwFBVV95cUxPcmFsWVBTNU0yREdoMjhZMGdlMUNVSFc4dkp1VnFZRGhIay00aHNJYUhDcWd3UVNfbzI3S2lWVGxRWEY2WFQxbzU3dFc3bEM0N0czclFrRWh0a0lRTEs1bUF3VGlUV1MyNF9QVXpOWU5JRmc2d1lENVUzLVNkN3p0WTFIc0tTQVBKTzFtU09XaFpUa3gtZnRReDlwVQ?oc=5",
-      "source": {
-        "name": "eltiempomx.com",
-        "url": "https://eltiempomx.com/"
-      },
-      "publishedAt": "2026-12-02T13:28:19.000Z",
-      "category": "clima",
-      "productIds": [],
-      "context": "Si el clima altera las cosechas o su distribución, puede cambiar la disponibilidad y los precios."
-    },
-    {
-      "id": "571a1d28741cbe39ffbd",
-      "title": "La zanahoria subió 65,56% en noviembre: estos son los alimentos que más se encarecieron en Lima, según el INEI",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNQ1lvZEEwcmRic29KdUdYdE9MckRsVzV0N01LTEdNU0s4MldQeTM3bXUyeksyZFpnMGNsaUp3a2RRMHowVnRmaGRDZ08zcGpMemhhbmllVkNkTWphaklhRkx6eXJtN09ObVhySjZLNjBBeTRkbTAwNXYyeDFVRmI5QnZQekRTTkJYak9ONUVCSkpzdEJIYUhWVlZPYkMyQmtzMlVXakVHbHFUZDhJd1hyeG9scG1UX3R2U2Z2c3otZEdKVkR5RGpGNmNKLU9HSDVIODBScjRNYmR5SWFDUjQ1X9IB-wFBVV95cUxPTmVqeU53VmF2enFKb2ZKOTc4eW9FRldKMXVmMUwzS1dOV0Y4dHNuVjJzZTlERDUxdlA5Sk51Vkg5ZXlmSWJIeEo4RnZmbmtOWGtQTVI0ZTlZZFd6Y2FpMWdBa1F2QXdNNFRmVjhrMVNXcDBhMWQ1X25aaElCOXhIUF80aUFUSjd6aVhBYmp3ZmhwelJrbENQc2JnT3pzSHlRSzg2NG1GaTl5Z2tuRXhiTEdwOExlREctQ0xhSFdYdl9JUUEyMmhvOER5UzM1Nl9iUnJkQjNiWUdDMUM1b0hqaGFlX1lSOERGMzRrUXdXd2dzZHFfMWRfRzh0bw?oc=5",
-      "source": {
-        "name": "Infobae",
-        "url": "https://www.infobae.com/"
-      },
-      "publishedAt": "2026-12-01T22:36:00.000Z",
-      "category": "mercado",
-      "productIds": [
-        "zanahoria"
-      ],
-      "context": "Si cambian la demanda, el comercio o los costos de venta, pueden cambiar los precios al consumidor."
-    },
-    {
       "id": "e7e1f6210919d1f29083",
       "title": "Precio del jitomate en México diciembre 2026: Sube cerca de los 90 pesos el kilo; costo por estado",
       "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNcDBUem1Tbm5BQkRsSXV1ZnFOVFJfYjRGeV92NUpaS2xORlhzaFozZ3BCWEk3cmtuNUlaOGxPUFlOS0V4d0VYTlNtSFY2ZGxSNFlPSFoteXJlbnZ6WEJ3QnN6YlNhd2h6VmFNSzNHMGQzN0xxdXgwbDdOQllxbTlGd0dGV0NxTUpwZ2YwN2hrQzdiUHlJU3VRb3Z1WjV2dndTcTFJVkZwell3MjA3VEozeHZUbU11MGVYZVlRdXRVZ2tCakFOdmJyUWlHQXlKX0ZlSVBR?oc=5",
@@ -681,6 +681,21 @@
       "context": "Si cambian la demanda, el comercio o los costos de venta, pueden cambiar los precios al consumidor."
     },
     {
+      "id": "571a1d28741cbe39ffbd",
+      "title": "La zanahoria subió 65,56% en noviembre: estos son los alimentos que más se encarecieron en Lima, según el INEI",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNQ1lvZEEwcmRic29KdUdYdE9MckRsVzV0N01LTEdNU0s4MldQeTM3bXUyeksyZFpnMGNsaUp3a2RRMHowVnRmaGRDZ08zcGpMemhhbmllVkNkTWphaklhRkx6eXJtN09ObVhySjZLNjBBeTRkbTAwNXYyeDFVRmI5QnZQekRTTkJYak9ONUVCSkpzdEJIYUhWVlZPYkMyQmtzMlVXakVHbHFUZDhJd1hyeG9scG1UX3R2U2Z2c3otZEdKVkR5RGpGNmNKLU9HSDVIODBScjRNYmR5SWFDUjQ1X9IB-wFBVV95cUxPTmVqeU53VmF2enFKb2ZKOTc4eW9FRldKMXVmMUwzS1dOV0Y4dHNuVjJzZTlERDUxdlA5Sk51Vkg5ZXlmSWJIeEo4RnZmbmtOWGtQTVI0ZTlZZFd6Y2FpMWdBa1F2QXdNNFRmVjhrMVNXcDBhMWQ1X25aaElCOXhIUF80aUFUSjd6aVhBYmp3ZmhwelJrbENQc2JnT3pzSHlRSzg2NG1GaTl5Z2tuRXhiTEdwOExlREctQ0xhSFdYdl9JUUEyMmhvOER5UzM1Nl9iUnJkQjNiWUdDMUM1b0hqaGFlX1lSOERGMzRrUXdXd2dzZHFfMWRfRzh0bw?oc=5",
+      "source": {
+        "name": "Infobae",
+        "url": "https://www.infobae.com/"
+      },
+      "publishedAt": "2026-12-01T08:00:00.000Z",
+      "category": "mercado",
+      "productIds": [
+        "zanahoria"
+      ],
+      "context": "Si cambian la demanda, el comercio o los costos de venta, pueden cambiar los precios al consumidor."
+    },
+    {
       "id": "6dd8bc0472e03271ea7d",
       "title": "El precio del jitomate en México subió 98.12% anual en la primera quincena de noviembre de 2026, el mayor salto desde 1996 según el Inegi, encareciendo el kilo entre 19.90 y 89.90 pesos para los hogares",
       "url": "https://news.google.com/rss/articles/CBMi4AJBVV95cUxQa1lSM3drbi1BNkw3U0FBX2dkbnBYRFo2RG5TUjZQa0lkRWViVTRwNGpFZmdCZUk5T1VDY0RfQ210djlseHBsN2dEcGZnclFYTXlxX3BxS0dkZWNJTGo1VDk3NGM0eTVaaVo1Tkg5bWNZY0lCTTNmVnVqR2ZZZ3BRLXFQMUJKcm5BaWZaSlhGQi1nTjFuNzFzNzJvUWZ6U0lkbmd6dVpLQ0FfUDJpU0VJUjVfbXZLNFpySnBSZmVsdEFnQTBGVlhzME5rQ2JKdkRxWUpqR0pGY0ZNQlJzeFYxWk51OS00aU02em90TVRhWlNJRlV0cUl3S05UeGtFcVlGeHRuZ0VjOUxSS3ZKeVVPYmZpc0RHR1kyLWp0aUFQQUZUY1hDRG9qbG1jemlEc3ZqUkFCa0FEUXNsRnUxdEhQaTRXaEhfN0I5a2lIZTUxTzdNamp4aEVYZkJ6dUVXM0lI0gH7AkFVX3lxTFBnU0xTWlZoMENmSE5pLUs2clpXQWtNUERIOWRCRElHdEZUWjdHcFhJNWMzMlRadzFZZlZrbnQ0VHg3QVJxZU4xZXg5WUZ4aHUtMHFTcWhzM09YTmw5VlV1bTFLTXhDZVdqSUNLa1JBeHFNZTJ5WndtT1U5NzNLTzVGVWxwVEZZT0YwSUNLeFFhQXVyWTNCbWRMeDMtSVVpaFhRQVdUZnN4Y1k1YVpCR2dtSzhqdHl2dEtoRHlFZ3V4aC1XVHRORmh6WjV4TjJTSDk0WTJZZ2h4dHZCY0dWNzgtSldRbFc0Qk5nb2N6TXdRdDFYd3pkLS1KanZYX1VHZWM4R3lKQWRrS2gzUFhXaE8tMjgyNXNfbjFucTk1ZDRRVDBkcXFuVFBPczFxLUlFQlF4UlA0Rk5FVW9zVGtwMW1CTGo3ZlVQalN2SGtydTg5WU9IenNtdXpIRmpSZ1NJQXZQejduSGRiMVp5Nko5aG81QmZNOGhmU2Q0SmM?oc=5",
@@ -692,21 +707,6 @@
       "category": "mercado",
       "productIds": [
         "jitomate"
-      ],
-      "context": "Si cambian la demanda, el comercio o los costos de venta, pueden cambiar los precios al consumidor."
-    },
-    {
-      "id": "031248efbee23f6a325a",
-      "title": "Aguacate Mexicano Refuerza su Defensa Sanitaria para Proteger Exportaciones a Estados Unidos",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQOU9jeFJURWRDREE5QndzUWxVZ1NhUG5zZHBORFdYektrNXJsMDk5X0trNjI4MVlWdkFCUUF5QTNFblpudWd6ZjFnN0lCaXdBZEVsOUE2Y05VLW5XbVZhWTNiOVIxZEVvMlRSb2JJSzlZbjl6Y1VjalhZdEhCTENuZXNaWjZNeUJVWDlrcW1uVklpU0F0UnpnVG5zN1VURXhaUUVwd2xOalpwOXFyeE9iT2xwRldSdDNoNFU4?oc=5",
-      "source": {
-        "name": "Diario CAMBIO22",
-        "url": "https://diariocambio22.mx/"
-      },
-      "publishedAt": "2026-11-30T19:32:55.000Z",
-      "category": "mercado",
-      "productIds": [
-        "aguacate"
       ],
       "context": "Si cambian la demanda, el comercio o los costos de venta, pueden cambiar los precios al consumidor."
     },
@@ -727,6 +727,21 @@
       "context": "Si cambian la demanda, el comercio o los costos de venta, pueden cambiar los precios al consumidor."
     },
     {
+      "id": "60ed04a23a0fbd7d03e7",
+      "title": "El aguacate mexicano fortalece su defensa sanitaria para proteger el mercado de EE.UU.",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNbTFiTUp0a3VLZVpIX1FMcUVLb3o1VlA2QU8wRVQwcnFBWVhFbXJiZ3NLVjRlaEwtbzdONmltX0QyNWItdEdKb05fQlRWVWhURVBvWFhISC1pdjl1TzFlMkxfWTFwelY0LWVuUFVBdlh1YlJCYmJZWHNyYXAwcGU3VVFiZUFINTVsbURDNU9YYUZteERFQUtqd2Frb2pEWWFOMGJQNzQ5TU1ob2tjTnlZakhPa3ZtUkU0dG40ZUlSaVNDMUpPVXhpc0hXYzF6YW1CZTBGQw?oc=5",
+      "source": {
+        "name": "AgroLatam",
+        "url": "https://www.agrolatam.com/"
+      },
+      "publishedAt": "2026-11-30T13:02:51.000Z",
+      "category": "mercado",
+      "productIds": [
+        "aguacate"
+      ],
+      "context": "Si cambian la demanda, el comercio o los costos de venta, pueden cambiar los precios al consumidor."
+    },
+    {
       "id": "dd8deab2b3ef441c064b",
       "title": "Precio de jitomate sube casi 100% y se vende hasta en 89.90 pesos el kilo: ¿por qué se encareció?",
       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZDdmeWpjUXBZVFVrTFZsTDdNRjdCdm1mX2U4bE10NmdGa2RhQmdKU2I1Z3o0a1lUMV91cEQzU2JEV2pPeFVWM1NQSXdrQ2l6aTR5cXZ1MGFfNm9HMFZQUlJ1RXdSb1d0djRaSlJDaVJabms5TS1XSlEzaTdOSEhFM1RXenZjNjFJdmZzeGFULXVtTXo2MHNEanh5STU3MGpvRmRvWGItOVltcEdnZW9mYlVaRkkxclJWREoxV18weEpHU2NzdndHRNIBzgFBVV95cUxPTC1DUXI0bWtMNDdJczk3cUlSOTFSMXpGN1FPX0tGZWtRdEdWVmpHVmFtSlVTTXdNakpTRkdhYTdwZl9SaFJ0LTE4d2Jab0huYUNkd1JyQ1UwaWwxRlpYMm5YZDBCd3RzNnJLYzhaUkVRYU1SNVQ5aTJ2Ry1RSW9RTjl0aEd3cURxRkFHUGhOS2JlTklsNjRDV0taRmlvcURwY05lOUZJeHhzcTdDbU1xZHpNOUMxclRmNnVvVHJsQzN3a3BPVTMxNnktVmJ4Zw?oc=5",
@@ -740,34 +755,6 @@
         "jitomate"
       ],
       "context": "Si cambian la demanda, el comercio o los costos de venta, pueden cambiar los precios al consumidor."
-    },
-    {
-      "id": "c42d4c07a04cfbed4225",
-      "title": "Inflación en México 2026: Precios de la canasta básica y alimentos suben en Diciembre",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNWmstNXBUamltb0M0d1hUR1FVZU1TbHZCekoweVZRTmlHMnpBODdaOTlTeWxMUWlLZnNkT3BJSXRwT1Bnb0k5VHRtUHI4cGNLbVhaVzNvdFp6LXljV2xNRTI2czdWc3FsdnBieHBud2FsQVRuZzdwajB5REpyNzhJalFHU1V4ZDdLRUl6YjljV0xyY0RJNG9sS2JaOE1mZEtkYndYb2ZtMzd3NVB5Z21PbEFTRlNJbXFjb1dRQ1BpQUNHT25tdVhObDl2V1REY0tmN292UjIyN3FhS1g2TkVGV2RDTQ?oc=5",
-      "source": {
-        "name": "TV Azteca",
-        "url": "https://www.tvazteca.com/"
-      },
-      "publishedAt": "2026-11-30T04:10:04.000Z",
-      "category": "mercado",
-      "productIds": [],
-      "context": "Si cambian la demanda, el comercio o los costos de venta, pueden cambiar los precios al consumidor."
-    },
-    {
-      "id": "ad96517ac6828acf4cde",
-      "title": "Lluvias dejan 44.6 millones de metros cúbicos de precipitación en CDMX; se mantiene Alerta Naranja",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPQzJ5c3Y1UTJWZDNVOFZkd0ZvTU4ya2JkaGJoeFZUMTh6dC0xNUNaVUl4bU9HLUZFaUEyNWJUa2o0WjJoX3J6OC11UmtFaHJRbEVpQ0pfZWdlMVFUNzVXYWJEMThCdGVrWVRYcWpPY2ZTcmhScE1mekdENGlYd1ZXRkxwNkl3ZjRqbkpLYTkzUXFaaUgxNXoxcE9BbmZNb2Q3Qnctb29IMlBBcERPOXFqN0psSy01TGFidkh1VTYzRTlrWUczclJuOFFnampxRFBZdHZqUzB1T01UbXBHeGc?oc=5",
-      "source": {
-        "name": "La Crónica de Hoy",
-        "url": "https://www.cronica.com.mx/"
-      },
-      "publishedAt": "2026-11-28T22:19:03.000Z",
-      "category": "clima",
-      "productIds": [
-        "naranja"
-      ],
-      "context": "Si el clima altera las cosechas o su distribución, puede cambiar la disponibilidad y los precios."
     },
     {
       "id": "e26c278d0007a5add544",
@@ -800,14 +787,14 @@
       "context": "Si el clima altera las cosechas o su distribución, puede cambiar la disponibilidad y los precios."
     },
     {
-      "id": "ba7ff24d1243afdb6a42",
-      "title": "Clima CDMX: Activan Alerta Naranja por lluvias fuertes en las 16 alcaldías",
-      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOQnQyenpiNGhSQm5yd1ZSeUI3ZEVrSU9vTlR4UFJHTDRyZ3R6b1lXMHJHOTVaY21FbHZHNGp2N3hleGZIdHVvRzA2SG9odnhmMnloNmo2OXVUeVJDd2xoOFM2OHkydE9yQVdNdVk4UGtmaE5FQ0hJSmpxd0lEc1dYSGtnUVlDQ3pvbk9DX241by1MdzZJMHFKWVluUFRfQldQM2RDdmc1SDE3WnVBVDYtbmVmQjA3RHNIazM4YzliQlhpbFNyTEpfaFF0V3l6Mnc0OEZOWTVmbGo2WlpYbndqbEE4NWpCa1ljZUs4YjM4TzVBSTjSAYcCQVVfeXFMTnd6Sm53c1VfS2szUVJJdUVDTDYtRDNBWF9faGI5dzRUYkd0OFI1SnVIYXBLZ093djNEb3E2azE1VzBZc0s5Z0lPSC00dVlMakhTTDFIS0xhVmxSMjQwUmIzV0lWalVaN1JuNzU3OHpNVmhGajQzLUhWRENPU1NxVkxrT05Cd0RPVG52Uk80WEdpdmxjOElaR25KdWdMWlREVUZwNFJzaS0wRm1ZWnBBUmp1UEtzV1FfZklPTHRCTjNSbENQNld4dDZjVm50STM4SnFuZDBNV0NxWkhmaEFXVDVwRkZVTURRVUl2M3hhSi1mbDhCaXFUUUMxZml1RDI1NDBBbVMxZWc?oc=5",
+      "id": "34960f2069a8d9248263",
+      "title": "Activan para este sábado Alerta Naranja por lluvias fuertes en toda la CDMX",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNdzI0ZXNTdE1SYWcwdlJGdWlmOTZlSEFQa3BpMHI3eDFzd3JpbnJBaHhTTjBQQkR6NkJIV3UzYXhSUlJET1NNQmU5VkZRVGhVZjFVUlFiOTBENTliMFR0UTBEc0JmeGNMYTBrZFctWVJFdXFIZUpRMUZwZkdBbTVlWWxRZUhkWVExZXBiXzYydWUwdXJISXBhWU01VHBXVWZO?oc=5",
       "source": {
-        "name": "El Universal",
-        "url": "https://www.eluniversal.com.mx/"
+        "name": "CMX Noticias",
+        "url": "https://cmxnoticias.mx/"
       },
-      "publishedAt": "2026-11-28T16:12:09.000Z",
+      "publishedAt": "2026-11-28T16:35:57.000Z",
       "category": "clima",
       "productIds": [
         "naranja"
@@ -823,21 +810,6 @@
         "url": "https://www.diariodemexico.com/"
       },
       "publishedAt": "2026-11-28T15:56:39.000Z",
-      "category": "clima",
-      "productIds": [
-        "naranja"
-      ],
-      "context": "Si el clima altera las cosechas o su distribución, puede cambiar la disponibilidad y los precios."
-    },
-    {
-      "id": "4aa424f820d001b60549",
-      "title": "Alerta Naranja en CDMX hoy: horarios y avenidas con lluvias",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNa3l1TDJIU0hkR3oycm1hM0F2SHpXSlhBR05CM21rRHg1bmtqRUJOWWhTbl9GTjVZTTExMU5BMlF3VGNrOUx0YjhKc3JWRkFuczZtYmVqMWdqclk1RTlnNjVZZXA5aXRnNzlvenBOVVhCN2ZtdDZ5Q1hsNGtoanY0TVBpVTVmU2NDNzcxRzVIU0NJMVJVbTRueUxCb1Z3eWRNTm5xb1ZxZWpFa2thYlZ6Mnc4TFptbXVydGlZUEJGM19uYkJ2dUdEMjRKdjF0MDUyeTdROTROQ1Nwakdsc0ZZSEFrYnlvVkk?oc=5",
-      "source": {
-        "name": "TV Azteca",
-        "url": "https://www.tvazteca.com/"
-      },
-      "publishedAt": "2026-11-28T15:23:22.000Z",
       "category": "clima",
       "productIds": [
         "naranja"
@@ -896,6 +868,21 @@
       "source": {
         "name": "LatinUS",
         "url": "https://latinus.us/"
+      },
+      "publishedAt": "2026-11-28T08:00:00.000Z",
+      "category": "clima",
+      "productIds": [
+        "naranja"
+      ],
+      "context": "Si el clima altera las cosechas o su distribución, puede cambiar la disponibilidad y los precios."
+    },
+    {
+      "id": "ba7ff24d1243afdb6a42",
+      "title": "Clima CDMX: Activan Alerta Naranja por lluvias fuertes en las 16 alcaldías",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOQnQyenpiNGhSQm5yd1ZSeUI3ZEVrSU9vTlR4UFJHTDRyZ3R6b1lXMHJHOTVaY21FbHZHNGp2N3hleGZIdHVvRzA2SG9odnhmMnloNmo2OXVUeVJDd2xoOFM2OHkydE9yQVdNdVk4UGtmaE5FQ0hJSmpxd0lEc1dYSGtnUVlDQ3pvbk9DX241by1MdzZJMHFKWVluUFRfQldQM2RDdmc1SDE3WnVBVDYtbmVmQjA3RHNIazM4YzliQlhpbFNyTEpfaFF0V3l6Mnc0OEZOWTVmbGo2WlpYbndqbEE4NWpCa1ljZUs4YjM4TzVBSTjSAYcCQVVfeXFMTnd6Sm53c1VfS2szUVJJdUVDTDYtRDNBWF9faGI5dzRUYkd0OFI1SnVIYXBLZ093djNEb3E2azE1VzBZc0s5Z0lPSC00dVlMakhTTDFIS0xhVmxSMjQwUmIzV0lWalVaN1JuNzU3OHpNVmhGajQzLUhWRENPU1NxVkxrT05Cd0RPVG52Uk80WEdpdmxjOElaR25KdWdMWlREVUZwNFJzaS0wRm1ZWnBBUmp1UEtzV1FfZklPTHRCTjNSbENQNld4dDZjVm50STM4SnFuZDBNV0NxWkhmaEFXVDVwRkZVTURRVUl2M3hhSi1mbDhCaXFUUUMxZml1RDI1NDBBbVMxZWc?oc=5",
+      "source": {
+        "name": "El Universal",
+        "url": "https://www.eluniversal.com.mx/"
       },
       "publishedAt": "2026-11-28T08:00:00.000Z",
       "category": "clima",
@@ -1085,21 +1072,6 @@
       "context": "Si el clima altera las cosechas o su distribución, puede cambiar la disponibilidad y los precios."
     },
     {
-      "id": "f02956a4c0de1e9fa876",
-      "title": "Activan Alertas Roja y Naranja en la CDMX por fuertes lluvias hoy viernes 27 de noviembre",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNajU5SXZQR1puOU90eUlCTmNSQ3pZWEZXVnZ1eW9PdEF4R3cxRF9aa1ZBTWxPM3hsMExKMENON2JYNXVwOUVOdDRQM2lBZjBaeU5BQjVMWEcyN1ZhakNhb0lSN0JXck9FRUtCbnI4VEVLSFR1UXl6ZUlBRmpNU2ozaDAzTUhFTXdOX0w3WW5YMlhVWXJGZFdBMS1DSVFpeGZCMFhmbjl3ZmlNSWVlbHBzblpEdHNXc1hZa1dudzNwNUw?oc=5",
-      "source": {
-        "name": "López-Dóriga Digital",
-        "url": "https://lopezdoriga.com/"
-      },
-      "publishedAt": "2026-11-27T08:00:00.000Z",
-      "category": "clima",
-      "productIds": [
-        "naranja"
-      ],
-      "context": "Si el clima altera las cosechas o su distribución, puede cambiar la disponibilidad y los precios."
-    },
-    {
       "id": "f0877ae673f3ffa90f18",
       "title": "Activan alertas naranja y amarilla por frío y heladas en 12 alcaldías de la CDMX",
       "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQM2hYU1h0elFrMUlnSm9OTmFnb3V5TDV3bHVlWDdVTkRLUFhNSThEV2JNQU8tVzFDRDBaLWZndVVPVEh5c09KV0doWEh3YjBtTG1NQ1hEUzQ2Z0h3YnRxSWlRYTNLT09lZ2hZbHRlLTR5US13eFBneHByNVYwVFdfVmtTZGFqZTM2WVhHelJQQ2x4UnFSaTVadDRHZXNidkY5RjBJY01yejlqSHFERXROcWEwT2VyeENUSjExUHVNMk80VzctYk9JdUJ5Skp0LVdWaDA3MFp4Nm1Ta0NZUlpwT21teTJDMkJTaXVVTlB3b2t6SW5WWk9SNEFZVFXSAZACQVVfeXFMT2tNNkh5Z0ZkOHVCMDRXVFlBa0VCMmZaNWs1ZlN2R1p3eE5XOVlORzZfRTdIWmNXT1lIQklWc3NXQm81aG1vV1l1Zk5wWHIzRWJqUnNuRmdsTDNJZ0MtRkhWYlFuUllQQWF4dHRqVGJYZUc2d0RsSXZ3VFAzZTl5cGp5WmdwTnRZSm1mRWhlVlV2MHBxeXNSYnlGaDduZ3VXaE1zWnpqNE41UGJRV0VDbmlCdG1nRzlYZi1IR0F0QkxVQy0wSmNrWlBZTUxNV2FkVkxYQU53UUpXTW96VzVnS0pHSm5uNERjTmVEX016c0dfb0NkQjhPSTZZN1RkVEJVaTZ3MnVGUndwQlp4Z2lzWU8?oc=5",
@@ -1113,6 +1085,21 @@
         "naranja"
       ],
       "context": "Si el clima altera las cosechas o su distribución, puede cambiar la disponibilidad y los precios."
+    },
+    {
+      "id": "e12e304a8a0d45965c27",
+      "title": "¡Desde $15 el kilo! Profeco revela dónde comprar la naranja más barata en México",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZ0lJN2RmeFRrZU9aZC12Y01MUS12dkNobk9DR0F1c291d3VobWVfVV96S29hYTNpVUZ0OE1zWGdVcFRVbm5HNlh0VjJLYjRyV3ZySzVDS1ZmcHZYMTNHZXJWLThpM3h1dlUwSm1ZMWRVRDJwenR4OGw2UXY5VjZVd2hrMnpWUC15cmI2aUpMbHpfZFVKcHQxSS1QMXdFV2FlTzFzSThjRTVNSXp1cVE?oc=5",
+      "source": {
+        "name": "Grupo Animal",
+        "url": "https://grupoanimal.mx/"
+      },
+      "publishedAt": "2026-11-26T08:00:00.000Z",
+      "category": "mercado",
+      "productIds": [
+        "naranja"
+      ],
+      "context": "Si cambian la demanda, el comercio o los costos de venta, pueden cambiar los precios al consumidor."
     },
     {
       "id": "eacffc0428ddd8cb6819",
@@ -1199,6 +1186,21 @@
       "context": "Si cambian la demanda, el comercio o los costos de venta, pueden cambiar los precios al consumidor."
     },
     {
+      "id": "11ff4dc705ff76ffd012",
+      "title": "Tomate, jitomate y chile poblano encabezan alzas de precios por inflación en México",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNaGI2NXZTMHJkZ196UGJvUUJEQnYxLUVldHE1UkxQa0hUT1ZGSWFjNUkyUnBmOHpTYk5QMFVRUDFtT0RSRGNyUVpuRFhaU0FnbXF5WkxHdjY4XzB0cHRxczhxdnN1bFZUZ0dDNHg0eU5NU0xCTjgxcl9QSFNIdl9CUm9ydzNXQko4TGN1c2tCSVVmaEdfT194NHFVSWlWcU1FekUxVDRzREZncF9jbzRPVFdhb0FRYnphN3c?oc=5",
+      "source": {
+        "name": "XEVA",
+        "url": "https://xeva.com.mx/"
+      },
+      "publishedAt": "2026-11-24T12:42:00.000Z",
+      "category": "mercado",
+      "productIds": [
+        "jitomate"
+      ],
+      "context": "Si cambian la demanda, el comercio o los costos de venta, pueden cambiar los precios al consumidor."
+    },
+    {
       "id": "14f20bbc229e42a1b741",
       "title": "Inflación en México: Precio del jitomate, tomate verde y chile poblano sube en primera quincena de noviembre",
       "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNN1JZd2NNT3gtc2hEWk5TNlZZOXFDVjRJeWNSRWJHNGhJbmhjQVVGSnBLSmVRdTd4TUdualJxWExwMEphZTdSOERjQmxBQi1Cbk13VmE3ZjhwaTRwaVlkTzZyc3NISlBIdXZNTzd2R0c3c2k5c0w0SUJyM3lmak9HX0VxZUlwNGRDNk1KRFg1aldNRDJZRlJyYzVSQzd1MUswdnFjSGpUWjc2Z3FfeFd1SmN0c2ZEN1pHTGJ5WXdEbDFvNUx3Ry1ZcVU0UGtmM3cyeGllUUpXRWk1b3Z4?oc=5",
@@ -1211,6 +1213,19 @@
       "productIds": [
         "jitomate"
       ],
+      "context": "Si cambian la demanda, el comercio o los costos de venta, pueden cambiar los precios al consumidor."
+    },
+    {
+      "id": "177ff727301c267db74d",
+      "title": "Cómo el fin del subsidio eléctrico y el alza de frutas y verduras dispararon la inflación en México a 3.96%",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNR0pRRXBRUnNOd25LelZURldyck1zcGNYbDI1ZTJQMnFnR0RGclpQSnlmeTh5ZFZXNkQtWVh5QTdNZWdtcDZqbmRmTVYza0xFYzIzQjFiWlA5QnptX1ktdFZ3cWtGcjZaYlF6akgwZnBkYzFmM0swN0JpNkJNT2t4N0FNakdJQUZIR1M0YXNfSnBIZm04Q2tnSlZKbWJsdHRVN1lKbW1wRGFhTWVjRjdyTVpNeVcyVXhwM3E2REV6OHVoNWh1RDZPZ0YwRUNUZFowUjhsenM5NDhTQzMwLVhVRjFKVW15RHgzZjAwMjZhV2o?oc=5",
+      "source": {
+        "name": "Revista GENTE",
+        "url": "https://www.revistagente.com/"
+      },
+      "publishedAt": "2026-11-24T08:00:00.000Z",
+      "category": "mercado",
+      "productIds": [],
       "context": "Si cambian la demanda, el comercio o los costos de venta, pueden cambiar los precios al consumidor."
     },
     {
@@ -1257,6 +1272,22 @@
       "context": "Si cambian la demanda, el comercio o los costos de venta, pueden cambiar los precios al consumidor."
     },
     {
+      "id": "4296cc8fe45a068d18c9",
+      "title": "Precios de alimentos se disparan hasta 400% y El Niño amenaza campañas agrícolas hasta 2028: papa, choclo y zanahoria entre los más afectados",
+      "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQQ0FxNXFFS2tDSkl2em1KYWRQTjM4amRxTWNGOUlPSk1rQlY0MnBZWWY0SE9uRXJOLWxzWVdwWWZyZW5IV091U2hCc0w4aFA3VVZvLUZuOHRndXRwTHAyZjVKZzFSZ3V5bEpSdjRtS2M0al9VRVVVSlFTeFFZTmhxZ0lQeWhIN2p2NUtoU0plSTdRMFlENGFCSEpfdUFMek00TXZRN0N4WmpXWlMzcFdoVGtOVnVuVlRVbEYwMWdtREVicThxZXFBencxYkUxRnBjdzE0UDJwMXU1blBuSVp4ZVNYUkJqVXRjOUpCU0MybUhHcUs2TWw4T3hKU3BUTWVCMGJhd1o5dkNtejdrTmRvTG93RE1zZw?oc=5",
+      "source": {
+        "name": "RPP Noticias",
+        "url": "https://rpp.pe/"
+      },
+      "publishedAt": "2026-11-24T08:00:00.000Z",
+      "category": "mercado",
+      "productIds": [
+        "papa",
+        "zanahoria"
+      ],
+      "context": "Si cambian la demanda, el comercio o los costos de venta, pueden cambiar los precios al consumidor."
+    },
+    {
       "id": "5d4a1ad61fb2cf2ec751",
       "title": "Tomate, Jitomate y Chile Poblano Aumentan de Precio por la Inflación en México",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNTkhqUlJ3c2FvTXlHLS1rVWt3R080UF80SlpuZ1VmOWZXazRUcFhyekZTNGdNQlNQLWJkRDN4aE9wZXRHWjRBTWJGdUREak5oRXNpSUVYZ2lGU1p3RDhlOUw0bTE4RS05aEtCdWR1ZW9aMEhRVTdhTDNheXg3d3laaDhsRjFMRG5jS2FlTGNNMlZSYVlVN054Nm9hX0tUNFpuaWIxS1lBSTBSVmVJNVkw?oc=5",
@@ -1278,6 +1309,21 @@
       "source": {
         "name": "La Jornada",
         "url": "https://www.jornada.com.mx/"
+      },
+      "publishedAt": "2026-11-24T08:00:00.000Z",
+      "category": "mercado",
+      "productIds": [
+        "jitomate"
+      ],
+      "context": "Si cambian la demanda, el comercio o los costos de venta, pueden cambiar los precios al consumidor."
+    },
+    {
+      "id": "d6660c161b1527eeaa80",
+      "title": "Tomate verde y jitomate 'presionan' precios; inflación en México llega a 3.96% en primera quincena de noviembr",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPbDEtbXdKU292djV6OG9iVV81bTRrYldpMXNUVFdydlNNZ2YxeTZjbVNjc3V5NUloeU5fYW81bl9qSFd4ZzNWdmlZd1pQUUwyLTh5RkhTM09WMUZfTWNacHhJOFZoalktMEI4WlZ4eXdKN0E2ME9CbnJYazRKcVB1bHFaZ1pzMzBGNVNrdEE4dUHSAZABQVVfeXFMT2FNUmdWTjZ5OElBSkJnXzl4WWhucHNhYnprVkh2OXVMRDVTRmVqTWJzRkw1dWhXemQ1WTN2Wmg4U3RQM1BqYjFDeHA4SlRzMkpQZFBaTTM1WU16a255YXE0LXJ6c1pMRURTdW5XZGw4dktlY0ppbDFRc0pRd1RNQjI3UWJUMjBQYWtDUVlCWWdx?oc=5",
+      "source": {
+        "name": "Milenio",
+        "url": "https://www.milenio.com/"
       },
       "publishedAt": "2026-11-24T08:00:00.000Z",
       "category": "mercado",
@@ -1356,6 +1402,19 @@
       "category": "mercado",
       "productIds": [],
       "context": "Si cambian la demanda, el comercio o los costos de venta, pueden cambiar los precios al consumidor."
+    },
+    {
+      "id": "d9a2c5b7098aa184183c",
+      "title": "Lluvias y demanda decembrina presionan precios de la canasta básica en Reynosa",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4wWXdlN2NCTTAya3haUE50YTJJQkhSVzU3Qk1qV0tjdEk5OHNWckl1Q2hJNHlheEVraTRtUFh4clBCM0lsSU5DZjF0dFV1M3RJRHUxT2MyTWJMbFBvZEE0R0ZvbWdWRmRtUEZhdjl1SmlTc3c?oc=5",
+      "source": {
+        "name": "Hora Cero Web",
+        "url": "https://horacero.com.mx/"
+      },
+      "publishedAt": "2026-11-19T08:00:00.000Z",
+      "category": "clima",
+      "productIds": [],
+      "context": "Si el clima altera las cosechas o su distribución, puede cambiar la disponibilidad y los precios."
     },
     {
       "id": "5418d817ad02ff095769",
@@ -1470,21 +1529,6 @@
       "category": "mercado",
       "productIds": [
         "cebolla"
-      ],
-      "context": "Si cambian la demanda, el comercio o los costos de venta, pueden cambiar los precios al consumidor."
-    },
-    {
-      "id": "6a5fcd70b5d1167bc511",
-      "title": "La fresa de Huelva mantiene a España como líder mundial en exportación y primer productor de la Unión Europea",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPbWMwakZ0NVFka1ZzRTNTRGlGbXFqcXNXLUF0S3hmZkhkOXp0ZU84OW9EcnlGb01ONjJ6Zi1teE1HZFVGVWU2cVphMjZvQUNrZWlVUkViSG9WblBhdmFKSzA2ekZjM3JNeGZyMmlaWG5CT2RkTXhja185d3NlNEtoM2ZlbEgwM2RTeTg1U2ZZdENEWnFQa2J6Ulg4TGtQM1k3X3B3NzB3bDFFZUNXSTVpY0lBOTFZbmp5SWxBWU1IME5meXF4QTNJR0pvRGpKYnlOZXpFUVdaTk5VVlHSAeABQVVfeXFMUGtFVjNzV1pKT0lrdlZ2ZXJqTDAyY2Y5T2JCbTU2aVg0RThjZWxDWl9udFE1MHlFVXlJMVZhc2VucC1GUDNfTmhGdVp0WWtPc3hwRGFkblNJVzVfR3lhektoQWYzT2hOQjVMMEdDWkMzSGhfdEVBTEEtWm55Umt6NVkzdkFOcU04WmtaQ2NNRVlIYmhrWjM5LTJGTkxxV3doN0hpTHBBVTdVR3cxaVktRUVKSnBKR0JfUHdRT0YwTkd5QVJjRFVZMmRiZGRtbk9uNkRQbDV2VlJMWEx0a3B6U00?oc=5",
-      "source": {
-        "name": "Huelva Información",
-        "url": "https://www.huelvainformacion.es/"
-      },
-      "publishedAt": "2026-11-15T08:00:00.000Z",
-      "category": "mercado",
-      "productIds": [
-        "fresa"
       ],
       "context": "Si cambian la demanda, el comercio o los costos de venta, pueden cambiar los precios al consumidor."
     },
@@ -2183,6 +2227,21 @@
       "context": "Si cambia el volumen de cosecha o el costo de producir, puede variar la oferta y el precio."
     },
     {
+      "id": "135033d4a57d514f2c45",
+      "title": "Productores mexicanos de aguacate levantan protesta y reanudan exportaciones hacia EEUU",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQaTBvVC1PdFJtbDNCM1VTNUM1OFpjQ3VZLTNxa0NPYlpabUxqZGg2cnoySF9CSlVSS0ZEeHdSN2RtdTFyOU0yVmFmMjRxTXVkdGxacDFORUtRTEhkZnozRWE1ZzFPNnZGNDVqdDJRQ2lIaktGbjB0YWxIS0JhdlVYWjhqa3pyRjZQX1B0M05uN0RZRk45ZGhYaHRoOEdCckRfVl9mejF6NldHMXNiZEh3atIBuAFBVV95cUxPdzlRZlNQZ2RIZUtCT3pLRWt1aXNuOU0wQUZhUjM3QWhpYW1aLXNWVWRhcXI4aWliTXBGWjZBYnczVFp3YnZuVVJaZ1BENHh0bWxnV2wycW9uWjhGQmNpVE5QQ0E3dnVoQzJVZ2VOdnhxUWtYcEJvOEFTa21iYjdFUDdyYlpDTHlCcDFRcTl5U01acWVkTlk1VTdVcjJISWwzSko4dVVhQXhVRFF2ZFEwTWxoZy0yY0d2?oc=5",
+      "source": {
+        "name": "Telemundo Tampa (49)",
+        "url": "https://www.telemundo49.com/"
+      },
+      "publishedAt": "2026-11-04T08:00:00.000Z",
+      "category": "mercado",
+      "productIds": [
+        "aguacate"
+      ],
+      "context": "Si cambian la demanda, el comercio o los costos de venta, pueden cambiar los precios al consumidor."
+    },
+    {
       "id": "2974002e5d1bd7ad0620",
       "title": "¿Inició la crisis alimentaria? Choclo, alverja y zanahoria suben de precio por problemas de abastecimiento",
       "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPRWpZdTg4dFVpY0EwTGpkdGNTT3BQelJmYW5XVURvMk9YNzNmYXpBdzkzX1daQnBXWnFITUpUcHdqZzY1VWo1WFlqVkNjaHczWnkzRVQ2M0d0cENrN19JS2h1aUg4aW5GYW9MX2ZqZlN2TzhyVDNlbFZ4QjhkU2pnTkZxQlRSSk5SYWQtbmpTN01HLTZsUk9qWHNuT0J4VHlIaGpfR0tQS2YzdktrUUlMaHZaV0VQNEZMQmRNQzVfWXhxY29Cbno4SU5MZm9nT212Ynd4eFBVRzF1ckll0gH3AUFVX3lxTE1uaGd4NXBETEcxZC1lUWFvX3lGRmZDVm1YM2wyYmlyVFpUWHZKdkdIbzI5Y0lWQVZrQlFiYmhyamFIU21tNGN0RHhfMHNwVGs5eUdTVWRRcjlFRklvczdqLVlrSWEtZ2RVXzdWbjUwS2JjSjZqdUtvLWFMRjBOMjRvblBkeXJ5Y2Q2YS1lYTdxSWdrMjZQY1lSUHZ6TGRIcy1DQnVpUl9ISWd6ZjRFb1ByVTY0Z1Vnd000aXN4Y0xSOXNaY3VFRWVxd29VX3JfZDFmSDFuSVJacTdHdmFIdVJ5NWZjTFZnSnpqSjNqUVhReGVQd1ZGNzA?oc=5",
@@ -2348,42 +2407,12 @@
       "context": "Si cambian la demanda, el comercio o los costos de venta, pueden cambiar los precios al consumidor."
     },
     {
-      "id": "cf64b481e1fadd8df9e1",
-      "title": "GCMA alerta que interrupciones en cosecha de aguacate amenazan la confianza del mercado estadounidense",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxORXJUQlF0RkpsRDljam85ZFZkTlE0Qjl0ckg0TDgyTldEMVI3OTZIOXN4YnF3RGJOeUxnWkR4UlF2V2tPQnVWR0J6ZHJZZWpsaWR5Skc2QnRIekpCd2pkMlpBeklOY0hBbG1lRVBGbnJ2dk9henEwZnpPWHhUX2NTcW1SdkpCSmlfcTFocWhoTmpoX3JlVzVtbURCclZGa01Ia1ZfdTZvR1c3aVZJeXRSU2tPN1BpcnV5bk8zZjBrTXpmcW1pVDlvSExnVmZEbS05NkpZcndfQkJKS01WOFY5WVVkWmRTOHc?oc=5",
-      "source": {
-        "name": "Debate",
-        "url": "https://www.debate.com.mx/"
-      },
-      "publishedAt": "2026-11-04T08:00:00.000Z",
-      "category": "produccion",
-      "productIds": [
-        "aguacate"
-      ],
-      "context": "Si cambia el volumen de cosecha o el costo de producir, puede variar la oferta y el precio."
-    },
-    {
       "id": "d2cd1ff99aecd6ba722f",
       "title": "Productores de aguacate de Michoacán acuerdan reanudar exportación a EU, ¿qué pasó?",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSUZHZzJFZk16c0Y0bjRrOEFZRlJsVzNTV1hjd0xtZ3pCRG9hSmM1cVN2UUVkcmRKbmJWR3gwblFvYjRTQXNpcWpRTzZKdDFMTzR1Vnh2U0ZKUmhCX3hDZnJaS0pmNjRQUE5SRGhFXzFWcFZBR0ZZTzhhN0QwWksyQ1RDVjJRUk9qT1gzTWZVNDFMLThhbUJyWE51aGphM2xnaGdzN0syNlBsemh5bXl1NzZB0gG3AUFVX3lxTE96QzBZNnVoOXhLdDNjSFNxWk14MnpHdERnQmh4ZnNENGl1R29TOURFd0Y5dk10MDZ2cXRyQUZQeC1fakVtRTM2YktzNHpSRzNoVWNtVF9tN0FsLW5Dd05PWkhRSVpPSDhELVFvbk82eHduRzA1WXVfR0tzbWZTY2l6TndmT0wtYWpnQXJ2YWlpV3dBaHh4NlVtV3BnOWRDbC05OVhjcXZWbUlNT093RnNsbFAzSWFERQ?oc=5",
       "source": {
         "name": "Imagen Radio",
         "url": "https://www.imagenradio.com.mx/"
-      },
-      "publishedAt": "2026-11-04T08:00:00.000Z",
-      "category": "mercado",
-      "productIds": [
-        "aguacate"
-      ],
-      "context": "Si cambian la demanda, el comercio o los costos de venta, pueden cambiar los precios al consumidor."
-    },
-    {
-      "id": "d4586b2fb9c251ef651a",
-      "title": "México reanuda exportación de aguacate el jueves, tras lograr acuerdo en precio",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNdnVzeml5NkpXTEQ2eUZZRE94VGZPQlFQSXNCeW9EQU44RGJQeGlGSWNydFJweHF4TXFuektyaktRQXlOaVlLal80eUdSVm0yQnlxWFUxRzJJSXZZWXlOdHhiRnRZSVo1MFlsUnpWS0ppTHI2ZEFwX0tBSW5SMWhVLUpDVTB0dGpuZE9abHEzRXo3SFhwenluazMxTGowcE4tREd2UW56b0JQZnlXYkZVX1pKUkRJUTNoM0dqVW8yVWp4VE1jMWl4N2FNeFA?oc=5",
-      "source": {
-        "name": "La Silla Rota",
-        "url": "https://lasillarota.com/"
       },
       "publishedAt": "2026-11-04T08:00:00.000Z",
       "category": "mercado",
@@ -2414,21 +2443,6 @@
       "source": {
         "name": "Ahora Tabasco Noticias",
         "url": "https://ahoratabasco.com/"
-      },
-      "publishedAt": "2026-11-04T08:00:00.000Z",
-      "category": "mercado",
-      "productIds": [
-        "aguacate"
-      ],
-      "context": "Si cambian la demanda, el comercio o los costos de venta, pueden cambiar los precios al consumidor."
-    },
-    {
-      "id": "de86337f83ceb51a086e",
-      "title": "Reanudan exportación de aguacate a EU tras acuerdo en Michoacán",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPT0sybzJZeE1YQm0wTHF0MFFOTEtJSkpRT2g4UmViUGwxbmhsUjNvSkp0c3lqb0hEc3BwazZiRFgwV2dnZW1lbXhBODFaM21NaU1nb19XM042RHBsbWVGVWozbUo3c2xrUUk3YW5LMzQza1NqX1gzZm9obm1zVHRTaHc0RGhPVVNrYjUzM05LNjJDTFBEbi1QSVVVTWM1bGNXa1ZzVFMwM1d0Wmd0bmJCQlhpNTU1Yld2eXc?oc=5",
-      "source": {
-        "name": "MVS Noticias",
-        "url": "https://mvsnoticias.com/"
       },
       "publishedAt": "2026-11-04T08:00:00.000Z",
       "category": "mercado",
@@ -2494,21 +2508,6 @@
         "aguacate"
       ],
       "context": "Si cambia el volumen de cosecha o el costo de producir, puede variar la oferta y el precio."
-    },
-    {
-      "id": "e4186c9ddd2c857c64f4",
-      "title": "APEAM prevé reanudar exportaciones de aguacate desde Michoacán",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxORTV6N3lkSEkwRzNXMlQtZ3NhU1ZqVkstS2FmdXQyWE5mSzQ5QWk5MTAxYmt5M29MdUpaeHBfNllHUDJDdXItT2pHWVNtX0NJZEFHd1lTVmZ2VWNlYkFMLUxxaDBUNGEzenpXbkZQTjNwSGdMWEFZYmZWbFFMV3U4NWxiMHQ4bUkzVXVYeFkyLXhYRWgtQ3ctbEJXOEtDX0dzUlRXNU5SdUxXRlFYTTJiSm1B?oc=5",
-      "source": {
-        "name": "Debate",
-        "url": "https://www.debate.com.mx/"
-      },
-      "publishedAt": "2026-11-03T08:00:00.000Z",
-      "category": "mercado",
-      "productIds": [
-        "aguacate"
-      ],
-      "context": "Si cambian la demanda, el comercio o los costos de venta, pueden cambiar los precios al consumidor."
     },
     {
       "id": "54f3ea5720e2e1cc7a7d",
@@ -2605,7 +2604,7 @@
       "title": "Alerta naranja por lluvias fuertes en Juárez este jueves",
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNcDNYUE5NaVl3Q25lSm56SG1IM2NubG03SjRsSno1bE85Qk13NzdpcVdwWDJaWWVZZ3cxMXl1LTdXZktkYS03LWNKOFI2bzQ4Q3F6czM2VmdVVzNrYW9fMjZ6TXQ3MXZYREhqNlBmUHJGdi1aa0pCWTFKNWxOblFRcnk4RUUzWThwNUZlMVFybw?oc=5",
       "source": {
-        "name": "Net Noticias",
+        "name": "Netnoticias.mx",
         "url": "https://netnoticias.mx/"
       },
       "publishedAt": "2026-10-29T07:00:00.000Z",
@@ -2661,6 +2660,21 @@
       "context": "Si cambia el volumen de cosecha o el costo de producir, puede variar la oferta y el precio."
     },
     {
+      "id": "4a4faf74a5545d14475c",
+      "title": "Ecuador: sequía, heladas y plagas reducen hasta 30 por ciento la superficie sembrada de papa en Carchi",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQamNVMFpwNFQwb3hGcElPMXVERFhuVmktZ1d2bEc5UWdtVUdtRlZOYl9VTjhWdG9ER01ST1pReElZNkE0Y3BXU0g1c0FxNlREOEYzTE5OUlJqMWFwbkJDVFplcmR4T2RsSEFlZnd5V1ktZGhDamV5Q3lDbGtWYnZ1ZmZuM1ZfMTJXbGNIb05VUFZ6bVNJLVBZX29rOHpPR3JXUFQxUURNZlhrWWlORG4xWXJCVldVTXctLU9tSkdPNGhuR0FwSUZKQg?oc=5",
+      "source": {
+        "name": "PotatoPro",
+        "url": "https://www.potatopro.com/"
+      },
+      "publishedAt": "2026-10-28T07:00:00.000Z",
+      "category": "clima",
+      "productIds": [
+        "papa"
+      ],
+      "context": "Si el clima altera las cosechas o su distribución, puede cambiar la disponibilidad y los precios."
+    },
+    {
       "id": "bf40c74446d5f762daaf",
       "title": "Afirma Ebrard que la cuota de EUA al jitomate elevó los precios en ese país",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBFSmJBT0dWVWJsbE56ODctUlJraklmWVFNZVM1SkhiMFZJNklYSkcwbEptUGpjUkJmdUpzeXFxdjhVZTRZNjZhcWdVcGI4OVE?oc=5",
@@ -2672,21 +2686,6 @@
       "category": "mercado",
       "productIds": [
         "jitomate"
-      ],
-      "context": "Si cambian la demanda, el comercio o los costos de venta, pueden cambiar los precios al consumidor."
-    },
-    {
-      "id": "03c4856350ecd0716d25",
-      "title": "El aguacate mexicano, en riesgo: California exige límites a las importaciones",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQdjk0NVo4emV2UUUtREpaTEYtZmN0cVpGbnE3eTJGbUNQSkZpa1QtTUhhQ3NqMzBpOUcwaURLM3d3bUY3SW81bWZVR2gxV2RTN21lcGkyU2wzbDRDaXVHTjJSMHA2bWhsNDY5LW9pUWVzSWtjOE5RcXZGTFlDZ25qZHRadG13NmplVmVLVHVuWlRBdlZScDFvY0ZUTkp4T1R0SWdIZkRXSUlXMXN1RFZaNTJMWWsyMXprcDBGc092WFFsdV9zWjRv?oc=5",
-      "source": {
-        "name": "AgroLatam",
-        "url": "https://www.agrolatam.com/"
-      },
-      "publishedAt": "2026-10-27T07:00:00.000Z",
-      "category": "mercado",
-      "productIds": [
-        "aguacate"
       ],
       "context": "Si cambian la demanda, el comercio o los costos de venta, pueden cambiar los precios al consumidor."
     },
@@ -2704,21 +2703,6 @@
         "naranja"
       ],
       "context": "Si el clima altera las cosechas o su distribución, puede cambiar la disponibilidad y los precios."
-    },
-    {
-      "id": "1cec4b741bef055f9517",
-      "title": "Aguacate mexicano bajo presión: productores de EE.UU. buscan limitar importaciones en la revisión del T-MEC",
-      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQaXo1YnIzQkRRODFUUE13ZDl1Wi0xSTZFMVlYQjlLdEYxdW1SZlRkMldDWExzMURvQzJNRTQ4MWdIOGsyMDM5bFV5OGpxTlBtSzJicFhsZ0twb0JpTFptc2Naek1ieUJ5S2lvVjRjeWlOdmFUY1VoZnFWTWt3SmtUOW1RazZGQzgzYmdHNlpoNzlIMHhFeGFqcEd5R3lsN1AwSmlkSlFlUGlsVUViNGtjRUs5cG9CVHl0U1d0eVVIZ2FackV2anNnSXZJZC16Mm9iM2VLWUQwNERfUWcwOEpfR3VRUGJJVHdmYWtsUXhVNmdxOGdzd1dJ?oc=5",
-      "source": {
-        "name": "Diario Frutícola",
-        "url": "https://www.diariofruticola.cl/"
-      },
-      "publishedAt": "2026-10-27T07:00:00.000Z",
-      "category": "mercado",
-      "productIds": [
-        "aguacate"
-      ],
-      "context": "Si cambian la demanda, el comercio o los costos de venta, pueden cambiar los precios al consumidor."
     },
     {
       "id": "7e4e30d73ff7117415c8",
@@ -2764,36 +2748,6 @@
       "context": "Si cambian la demanda, el comercio o los costos de venta, pueden cambiar los precios al consumidor."
     },
     {
-      "id": "6b16d2c9a2d4dc711802",
-      "title": "Aguacate michoacano enfrenta bajos precios por mayor competencia nacional e internacional - El Sol de Morelia",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPbDI4dWtIWlNpcWJROGpKaHBvM1BTM0xjVVE3bmZOWjJPUkZZeUZfTHR4aVBlcklWV0JjWEZhbkhvdHFxQTF4TV9wQ19uUllzSWZaanAtczRRNDlyWkV4S0twMjBFa3Z0U2d3SmZ3R1RIUTlwYUh0aWw0UWF4QUo0OGotT21MbzdnelJiMTl6cVpPbGM3dE16amxpOGp1aHNNOEpDM240V20tUlRYZVFGYWk4OUNrZ3VVU091TExSaFdDWkdhdFF5amMwRDhVbFlSRV8wUjQtUDk?oc=5",
-      "source": {
-        "name": "El Sol de México",
-        "url": "https://oem.com.mx/"
-      },
-      "publishedAt": "2026-10-26T07:00:00.000Z",
-      "category": "mercado",
-      "productIds": [
-        "aguacate"
-      ],
-      "context": "Si cambian la demanda, el comercio o los costos de venta, pueden cambiar los precios al consumidor."
-    },
-    {
-      "id": "7ee6e92ac1f8cd9531e6",
-      "title": "T-MEC: Estados Unidos busca aranceles para el aguacate y el acero mexicanos",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPb3FlcWlxNDNRaDdKd3ZaN2lRUXBsMDBRLWdHSGw3bEJsLU9NZVFMZVlYaWNiN1ZoRUM0NEx5X3ZRZEoxQkUtclpOVUgwZ1VPNVZWeFZpZmV3T0NCMXNadmU3dWllYkhGbXYza241V1BUWDlTcWt1VVpfUUhxS1pYUGNnZHRuYTUzUl80?oc=5",
-      "source": {
-        "name": "EL CEO",
-        "url": "https://elceo.com/"
-      },
-      "publishedAt": "2026-10-26T07:00:00.000Z",
-      "category": "mercado",
-      "productIds": [
-        "aguacate"
-      ],
-      "context": "Si cambian la demanda, el comercio o los costos de venta, pueden cambiar los precios al consumidor."
-    },
-    {
       "id": "a54d8dac529d88c74cdd",
       "title": "Caen los precios del jitomate y el limón; el campo deja de impulsar la inflación en México",
       "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPbGdNMkdHRDNHa1VXRkp1RFVqLUhLNFFMTzg2cEUwMVgwV3loeWszT2xSWEh3emFhUDVEekVkTk80S1FmblB0SzdyMUl1a1NZV1B2Y1lNVmZ3WU1qYkZSWDd5Q2Z2b2JzNTRCa3VKc29BX2s4dHF5TUYtTE5uaWstd1BJc1R2NTE1U0ZwY2RoeTZoaDZROUdkSkh4dGMzMzhQenRPYmZNeUxtckdiMm41Ukp2akt3WE92WG5zWHB0NUhuMmJSQWxnN296WmI4THlLdkZhQmZ3?oc=5",
@@ -2807,19 +2761,6 @@
         "jitomate",
         "limon"
       ],
-      "context": "Si cambian la demanda, el comercio o los costos de venta, pueden cambiar los precios al consumidor."
-    },
-    {
-      "id": "3bf627b22fd80db2e7da",
-      "title": "El tomate y la luz suben la inflación en octubre: Conoce el costo de la canasta básica",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxObWZyUWhQczlUUktPOUhjM3dQbGpGcmY2eVkwZERYRnNLTjNaUkdiWUNFb0dVekVYWUNqOEFmdVc5QnF0U0JKYmF0aWZPbnk3bmxqNk8xM3loQ29xRmRRN1dUNXpaMlRnRmRDbFpOMWVpUUNpSGRqRzBEWTNEMUJidHV5M0N6VmU3bVZtTk1HUktxZHpwRHdla3BhVkxtUGdFZUlDUVZQUkhmM1pBakp1bFVBVlpjaGJuUFZTSFYtVFhITFRkYWU2Nk1zZV80ek1jT2ZhT3hZd9IB3AFBVV95cUxOSkpfbF9LVW93LUp1eXNNdkNzaE1EdmN0YlJvYXVfQjR2aEtZb3VQenVFZVlqNkZZeC01VnFuMWh5Zkc3RkJUY0RWUDh5RlN5eENyVWdrOThSQlgwYTByMlZuS2pJUDNkQVQtT05sa0FkemJLSWJHUy16X2JFS3VpY29jb3ItaHVoRUJYZVIwSlliRzdsNzc1di1YdnJEM2h6MC1lS0hQdEdTcVFGUVlBREptUFVORFZUYklyNEpqeENVTERtdDR3MkMzaDl1eXRzQXlCd3JKTlRMVkt0?oc=5",
-      "source": {
-        "name": "El Informador",
-        "url": "https://www.informador.mx/"
-      },
-      "publishedAt": "2026-10-25T07:00:00.000Z",
-      "category": "mercado",
-      "productIds": [],
       "context": "Si cambian la demanda, el comercio o los costos de venta, pueden cambiar los precios al consumidor."
     }
   ]
