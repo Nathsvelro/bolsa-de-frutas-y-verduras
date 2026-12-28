@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-26T06:29:30.540Z",
+  "generatedAt": "2026-12-28T15:00:27.735Z",
   "sources": {
     "sniim": {
       "id": "sniim",
@@ -9,7 +9,7 @@
       "kind": "mayoreo",
       "cadence": "diaria",
       "dataDate": "2026-12-24",
-      "fetchedAt": "2026-12-26T06:29:29.494Z",
+      "fetchedAt": "2026-12-28T15:00:26.139Z",
       "status": "ok",
       "error": null
     },
